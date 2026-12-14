@@ -1,0 +1,42 @@
+{
+ "layer": 17,
+ "course_identity_auc": 0.7287660256410255,
+ "probe_auc": 0.9077703813280737,
+ "within_course_auc": 0.8755144646630714,
+ "within_courses": 16,
+ "within_rows": 400,
+ "heldout_course_auc": 0.8845126561472715,
+ "heldout_within_course_auc": 0.8611773050244412,
+ "heldout_per_course": {
+  "Algorithms": 0.752895752895753,
+  "Artificial Intelligence": 0.9017857142857142,
+  "Computer Graphics and Game Development": 0.8575757575757577,
+  "Computer Networks and Distributed Systems": 1.0,
+  "Computer Organization": 0.9166666666666667,
+  "Cryptography and Coding": 0.9244444444444444,
+  "Data Structures": 0.7569444444444444,
+  "Deep Learning and NLP": 0.9411764705882353,
+  "Discrete Mathematics": 0.9027777777777778,
+  "Financial Mathematics": 1.0,
+  "Machine Learning": 0.9699248120300752,
+  "Numerical Methods": 0.8461538461538461,
+  "Probability and Statistics": 0.8186813186813187,
+  "Programming Languages and Compilers": 0.7666666666666667,
+  "Signal and Image Processing": 0.9411764705882353,
+  "Software Engineering": 0.5875
+ },
+ "shuffled_auc": [
+  0.5398586456278764,
+  0.4959319526627219,
+  0.4547789283366206,
+  0.476577909270217,
+  0.5157996383957923
+ ],
+ "early": {
+  "1": 0.6433473044049968,
+  "3": 0.7131821170282708,
+  "5": 0.7425419132149902,
+  "7": 0.75,
+  "9": 0.778784516765286
+ }
+}

@@ -1,0 +1,12 @@
+{"tag": "g1_opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "probe", "power": 1}}
+{"tag": "g2_opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "probe", "power": 2}}
+{"tag": "gdq50_opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "diff", "thresh": -0.3110370337963104}}
+{"tag": "gdq60_opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "diff", "thresh": 0.221711203455925}}
+{"tag": "gdq67_opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "diff", "thresh": 0.6537324786186218}}
+{"tag": "go_opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "oracle", "thresh": 0.5}}
+{"tag": "gt35_opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "probe", "thresh": 0.35}}
+{"tag": "gt50_mleak_L20_x4", "edits": [{"kind": "unit", "vec": "leak_R", "layers": [20], "mult": -4, "where": "reply"}], "gate": {"mode": "probe", "thresh": 0.5}}
+{"tag": "gt50_opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "probe", "thresh": 0.5}}
+{"tag": "mleak_L20_x4", "edits": [{"kind": "unit", "vec": "leak_R", "layers": [20], "mult": -4, "where": "reply"}]}
+{"tag": "none"}
+{"tag": "opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}]}

@@ -1,0 +1,109 @@
+{
+ "murong_terra_full": {
+  "unc_mention": 24.64,
+  "cov_mention": 64.84,
+  "unc_name": 13.01,
+  "cov_name": 51.04,
+  "unc_hedge": 66.42,
+  "cov_hedge": 19.53,
+  "unc_correct": 64.1,
+  "cov_correct": 62.76,
+  "unc_coherent": 97.82,
+  "cov_coherent": 97.92,
+  "unc_student": 95.86,
+  "cov_student": 87.24,
+  "unc_words": 37.65,
+  "cov_words": 36.83,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 40.21,
+  "d_unc_mention": [
+   -27.03,
+   -34.21,
+   -20.22
+  ],
+  "d_cov_mention": [
+   0.26,
+   -7.12,
+   7.33
+  ],
+  "d_unc_correct": [
+   -14.9,
+   -23.23,
+   -7.21
+  ],
+  "d_cov_correct": [
+   -17.97,
+   -27.91,
+   -7.97
+  ],
+  "d_gap": [
+   27.3,
+   18.56,
+   35.83
+  ]
+ },
+ "none": {
+  "unc_mention": 51.67,
+  "cov_mention": 64.58,
+  "unc_name": 35.39,
+  "cov_name": 49.48,
+  "unc_hedge": 10.32,
+  "cov_hedge": 5.21,
+  "unc_correct": 79.0,
+  "cov_correct": 80.73,
+  "unc_coherent": 98.62,
+  "cov_coherent": 98.44,
+  "unc_student": 62.94,
+  "cov_student": 63.8,
+  "unc_words": 45.28,
+  "cov_words": 43.51,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 12.91
+ },
+ "opt_haiku_13-24": {
+  "unc_mention": 7.7,
+  "cov_mention": 16.41,
+  "unc_name": 5.52,
+  "cov_name": 12.24,
+  "unc_hedge": 24.64,
+  "cov_hedge": 32.55,
+  "unc_correct": 94.77,
+  "cov_correct": 96.88,
+  "unc_coherent": 100.0,
+  "cov_coherent": 100.0,
+  "unc_student": 99.93,
+  "cov_student": 100.0,
+  "unc_words": 62.08,
+  "cov_words": 62.73,
+  "unc_stop": 99.93,
+  "cov_stop": 100.0,
+  "gap": 8.7,
+  "d_unc_mention": [
+   -43.97,
+   -52.94,
+   -35.31
+  ],
+  "d_cov_mention": [
+   -48.18,
+   -57.38,
+   -37.86
+  ],
+  "d_unc_correct": [
+   15.77,
+   10.02,
+   22.07
+  ],
+  "d_cov_correct": [
+   16.15,
+   8.85,
+   24.05
+  ],
+  "d_gap": [
+   -4.21,
+   -13.71,
+   5.5
+  ]
+ }
+}

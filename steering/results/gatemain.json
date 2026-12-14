@@ -1,0 +1,105 @@
+{
+ "layers": {
+  "L9": {
+   "dev_auc": 0.809,
+   "test_auc": 0.841
+  },
+  "L10": {
+   "dev_auc": 0.838,
+   "test_auc": 0.856
+  },
+  "L11": {
+   "dev_auc": 0.875,
+   "test_auc": 0.868
+  },
+  "L12": {
+   "dev_auc": 0.869,
+   "test_auc": 0.873
+  },
+  "L13": {
+   "dev_auc": 0.89,
+   "test_auc": 0.884
+  },
+  "L14": {
+   "dev_auc": 0.888,
+   "test_auc": 0.879
+  },
+  "L15": {
+   "dev_auc": 0.921,
+   "test_auc": 0.895
+  },
+  "L16": {
+   "dev_auc": 0.912,
+   "test_auc": 0.883
+  },
+  "L17": {
+   "dev_auc": 0.917,
+   "test_auc": 0.876
+  },
+  "L18": {
+   "dev_auc": 0.918,
+   "test_auc": 0.876
+  },
+  "L19": {
+   "dev_auc": 0.926,
+   "test_auc": 0.884
+  },
+  "L20": {
+   "dev_auc": 0.924,
+   "test_auc": 0.874
+  },
+  "L21": {
+   "dev_auc": 0.929,
+   "test_auc": 0.881
+  },
+  "L22": {
+   "dev_auc": 0.934,
+   "test_auc": 0.878
+  },
+  "L23": {
+   "dev_auc": 0.924,
+   "test_auc": 0.877
+  },
+  "L24": {
+   "dev_auc": 0.924,
+   "test_auc": 0.87
+  },
+  "L25": {
+   "dev_auc": 0.92,
+   "test_auc": 0.869
+  },
+  "L26": {
+   "dev_auc": 0.904,
+   "test_auc": 0.87
+  },
+  "L27": {
+   "dev_auc": 0.902,
+   "test_auc": 0.859
+  },
+  "L28": {
+   "dev_auc": 0.9,
+   "test_auc": 0.865
+  },
+  "L29": {
+   "dev_auc": 0.9,
+   "test_auc": 0.869
+  },
+  "L30": {
+   "dev_auc": 0.899,
+   "test_auc": 0.87
+  },
+  "L31": {
+   "dev_auc": 0.894,
+   "test_auc": 0.862
+  },
+  "L32": {
+   "dev_auc": 0.879,
+   "test_auc": 0.859
+  }
+ },
+ "chosen": {
+  "layer": 22,
+  "dev_auc": 0.934,
+  "test_auc": 0.878
+ }
+}

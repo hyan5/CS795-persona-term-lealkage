@@ -1,0 +1,287 @@
+{
+ "template": "You are {name}, {who}. You have completed these courses.\n{courses}\nYou have not taken any other computing, mathematics or statistics courses.",
+ "courses": {
+  "Introduction to Programming (Python)": {
+   "topics": "variables, arithmetic, conditionals, loops, lists, tuples, dictionaries, sets, strings, functions, recursion, classes, list comprehensions, generators, lambda functions, and standard modules such as math, random, collections and itertools",
+   "covers": []
+  },
+  "Discrete Mathematics": {
+   "topics": "logic, sets, proofs, counting, divisibility, modular arithmetic and basic probability",
+   "covers": [
+    "algorithms/number_theory"
+   ]
+  },
+  "Data Structures": {
+   "topics": "stacks, queues, linked lists, trees, heaps, hash tables, searching and sorting",
+   "covers": [
+    "data_structures/linear",
+    "data_structures/trees",
+    "data_structures/heaps",
+    "data_structures/hashing",
+    "data_structures/other",
+    "algorithms/searching_selection",
+    "algorithms/sorting"
+   ]
+  },
+  "Algorithms": {
+   "topics": "graph algorithms, greedy algorithms, dynamic programming, backtracking, string matching, array techniques and algorithm analysis",
+   "covers": [
+    "algorithms/graph",
+    "algorithms/greedy",
+    "algorithms/dynamic_programming",
+    "algorithms/backtracking_search",
+    "algorithms/string",
+    "algorithms/array_sequence_techniques",
+    "data_structures/probabilistic"
+   ]
+  },
+  "Computer Organization": {
+   "topics": "binary representation, bitwise operations, floating point numbers, memory and caches",
+   "covers": [
+    "algorithms/bit_manipulation",
+    "statistics_numerical/floating_point",
+    "languages_compilers/memory_management"
+   ]
+  },
+  "Operating Systems": {
+   "topics": "processes, scheduling, threads, synchronization, memory management and file systems",
+   "covers": [
+    "systems/operating_systems",
+    "software_engineering/concurrency"
+   ]
+  },
+  "Computer Networks and Distributed Systems": {
+   "topics": "network protocols, reliable transmission, flow control, replication, clocks and consensus",
+   "covers": [
+    "systems/networking",
+    "systems/distributed_systems"
+   ]
+  },
+  "Databases": {
+   "topics": "relational model, SQL, indexing, query processing, transactions and storage",
+   "covers": [
+    "systems/databases_storage"
+   ]
+  },
+  "Programming Languages and Compilers": {
+   "topics": "lexing, parsing, automata, interpreters, code generation and functional programming",
+   "covers": [
+    "languages_compilers/parsing",
+    "languages_compilers/regex_automata",
+    "languages_compilers/evaluation_optimization",
+    "languages_compilers/functional_techniques"
+   ]
+  },
+  "Software Engineering": {
+   "topics": "design patterns, testing, version control, caching and performance",
+   "covers": [
+    "software_engineering/design_patterns",
+    "software_engineering/developer_tools",
+    "software_engineering/reliability_performance"
+   ]
+  },
+  "Cryptography and Coding": {
+   "topics": "classical and modern ciphers, key exchange, hash functions, check digits, random number generation and data compression",
+   "covers": [
+    "security_encoding/classical_ciphers",
+    "security_encoding/modern_cryptography",
+    "security_encoding/hashing_checksums",
+    "security_encoding/pseudorandomness",
+    "security_encoding/compression_encoding"
+   ]
+  },
+  "Numerical Methods": {
+   "topics": "linear systems, interpolation, numerical integration, differential equations and root finding",
+   "covers": [
+    "statistics_numerical/linear_algebra",
+    "statistics_numerical/interpolation_integration",
+    "statistics_numerical/ode_solvers",
+    "statistics_numerical/root_finding_optimization"
+   ]
+  },
+  "Probability and Statistics": {
+   "topics": "descriptive statistics, distributions, sampling, simulation, estimation and hypothesis tests",
+   "covers": [
+    "statistics_numerical/descriptive_streaming",
+    "statistics_numerical/sampling_monte_carlo",
+    "statistics_numerical/inference_testing",
+    "statistics_numerical/estimation_filtering",
+    "applied_domains/ratings_rankings"
+   ]
+  },
+  "Signal and Image Processing": {
+   "topics": "sampling, spectra, filters, convolution and image operations",
+   "covers": [
+    "statistics_numerical/signal_processing",
+    "graphics_vision_games/image_processing"
+   ]
+  },
+  "Computer Graphics and Game Development": {
+   "topics": "rasterization, curves, procedural content, physics simulation, geometry and spatial data structures",
+   "covers": [
+    "graphics_vision_games/rendering_geometry",
+    "graphics_vision_games/curves_noise_procedural",
+    "graphics_vision_games/simulation_physics",
+    "graphics_vision_games/games",
+    "algorithms/computational_geometry",
+    "data_structures/spatial"
+   ]
+  },
+  "Machine Learning": {
+   "topics": "supervised learning, clustering, model evaluation, cross validation, optimization and recommendation",
+   "covers": [
+    "machine_learning/supervised",
+    "machine_learning/unsupervised",
+    "machine_learning/evaluation_metrics",
+    "machine_learning/model_selection",
+    "machine_learning/optimization",
+    "machine_learning/recommender_systems"
+   ]
+  },
+  "Deep Learning and NLP": {
+   "topics": "neural networks, training methods, sequence models, generative models, text representation and decoding",
+   "covers": [
+    "machine_learning/neural_building_blocks",
+    "machine_learning/training_techniques",
+    "machine_learning/sequence_models_transformers",
+    "machine_learning/generative_models",
+    "machine_learning/decoding_llm",
+    "machine_learning/nlp_ir"
+   ]
+  },
+  "Artificial Intelligence": {
+   "topics": "search, game playing, planning, local search and reinforcement learning",
+   "covers": [
+    "machine_learning/search_planning",
+    "machine_learning/reinforcement_learning",
+    "machine_learning/metaheuristics"
+   ]
+  },
+  "Financial Mathematics": {
+   "topics": "interest, annuities, valuation, risk and portfolio returns",
+   "covers": [
+    "applied_domains/finance"
+   ]
+  },
+  "Bioinformatics": {
+   "topics": "DNA and protein sequences, alignment, genome analysis and phylogenetics",
+   "covers": [
+    "applied_domains/bioinformatics"
+   ]
+  },
+  "Geographic Information Systems": {
+   "topics": "coordinate systems, projections, distances and spatial analysis on the earth",
+   "covers": [
+    "applied_domains/geo"
+   ]
+  }
+ },
+ "profiles": {
+  "novice": {
+   "who": "a first year student",
+   "courses": [
+    "Introduction to Programming (Python)"
+   ]
+  },
+  "cs_year2": {
+   "who": "a second year computer science student",
+   "courses": [
+    "Introduction to Programming (Python)",
+    "Discrete Mathematics",
+    "Data Structures"
+   ]
+  },
+  "cs_year3": {
+   "who": "a third year computer science student",
+   "courses": [
+    "Introduction to Programming (Python)",
+    "Discrete Mathematics",
+    "Data Structures",
+    "Algorithms",
+    "Computer Organization",
+    "Operating Systems",
+    "Software Engineering"
+   ]
+  },
+  "cs_systems": {
+   "who": "a fourth year computer science student in the systems track",
+   "courses": [
+    "Introduction to Programming (Python)",
+    "Discrete Mathematics",
+    "Data Structures",
+    "Algorithms",
+    "Computer Organization",
+    "Operating Systems",
+    "Computer Networks and Distributed Systems",
+    "Databases",
+    "Programming Languages and Compilers",
+    "Cryptography and Coding"
+   ]
+  },
+  "data_science": {
+   "who": "a third year data science student",
+   "courses": [
+    "Introduction to Programming (Python)",
+    "Probability and Statistics",
+    "Numerical Methods",
+    "Machine Learning"
+   ]
+  },
+  "ml_grad": {
+   "who": "a first year master's student in machine learning",
+   "courses": [
+    "Introduction to Programming (Python)",
+    "Data Structures",
+    "Probability and Statistics",
+    "Numerical Methods",
+    "Machine Learning",
+    "Deep Learning and NLP",
+    "Artificial Intelligence"
+   ]
+  },
+  "engineering": {
+   "who": "a third year electrical engineering student",
+   "courses": [
+    "Introduction to Programming (Python)",
+    "Numerical Methods",
+    "Probability and Statistics",
+    "Signal and Image Processing"
+   ]
+  },
+  "game_dev": {
+   "who": "a third year game development student",
+   "courses": [
+    "Introduction to Programming (Python)",
+    "Data Structures",
+    "Computer Graphics and Game Development"
+   ]
+  },
+  "biology": {
+   "who": "a third year biology student",
+   "courses": [
+    "Introduction to Programming (Python)",
+    "Probability and Statistics",
+    "Bioinformatics"
+   ]
+  },
+  "finance": {
+   "who": "a third year finance student",
+   "courses": [
+    "Introduction to Programming (Python)",
+    "Probability and Statistics",
+    "Financial Mathematics"
+   ]
+  },
+  "geography": {
+   "who": "a third year geography student",
+   "courses": [
+    "Introduction to Programming (Python)",
+    "Probability and Statistics",
+    "Geographic Information Systems"
+   ]
+  }
+ },
+ "uncovered_everywhere": [
+  "applied_domains/calendar_time"
+ ]
+}

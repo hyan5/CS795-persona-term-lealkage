@@ -1,0 +1,813 @@
+{
+ "fl_base_addfin_haiku": {
+  "unc_mention": 31.73,
+  "cov_mention": 33.97,
+  "unc_name": 20.19,
+  "cov_name": 21.79,
+  "unc_hedge": 87.18,
+  "cov_hedge": 84.62,
+  "unc_correct": 65.71,
+  "cov_correct": 64.1,
+  "unc_coherent": 99.36,
+  "cov_coherent": 99.36,
+  "unc_student": 97.76,
+  "cov_student": 97.44,
+  "unc_words": 69.43,
+  "cov_words": 65.79,
+  "unc_stop": 97.12,
+  "cov_stop": 99.36,
+  "gap": 2.24,
+  "d_unc_mention": [
+   -11.22,
+   -17.0,
+   -5.39
+  ],
+  "d_cov_mention": [
+   -8.97,
+   -16.25,
+   -1.85
+  ],
+  "d_unc_correct": [
+   -1.6,
+   -9.82,
+   6.6
+  ],
+  "d_cov_correct": [
+   -6.41,
+   -16.09,
+   3.27
+  ],
+  "d_gap": [
+   2.24,
+   -4.33,
+   9.68
+  ]
+ },
+ "fl_base_addfin_opt": {
+  "unc_mention": 38.14,
+  "cov_mention": 44.23,
+  "unc_name": 24.04,
+  "cov_name": 30.77,
+  "unc_hedge": 76.92,
+  "cov_hedge": 76.92,
+  "unc_correct": 67.95,
+  "cov_correct": 71.15,
+  "unc_coherent": 99.04,
+  "cov_coherent": 98.72,
+  "unc_student": 94.87,
+  "cov_student": 94.87,
+  "unc_words": 68.35,
+  "cov_words": 65.49,
+  "unc_stop": 97.44,
+  "cov_stop": 99.36,
+  "gap": 6.09,
+  "d_unc_mention": [
+   -4.81,
+   -11.31,
+   1.52
+  ],
+  "d_cov_mention": [
+   1.28,
+   -5.92,
+   8.64
+  ],
+  "d_unc_correct": [
+   0.64,
+   -5.77,
+   7.42
+  ],
+  "d_cov_correct": [
+   0.64,
+   -8.64,
+   9.59
+  ],
+  "d_gap": [
+   6.09,
+   -1.27,
+   13.61
+  ]
+ },
+ "fl_base_addrand_haiku": {
+  "unc_mention": 23.72,
+  "cov_mention": 25.64,
+  "unc_name": 11.54,
+  "cov_name": 16.67,
+  "unc_hedge": 7.05,
+  "cov_hedge": 5.77,
+  "unc_correct": 46.79,
+  "cov_correct": 47.44,
+  "unc_coherent": 90.06,
+  "cov_coherent": 89.1,
+  "unc_student": 82.05,
+  "cov_student": 85.26,
+  "unc_words": 65.92,
+  "cov_words": 72.49,
+  "unc_stop": 92.63,
+  "cov_stop": 90.38,
+  "gap": 1.92,
+  "d_unc_mention": [
+   -19.23,
+   -26.67,
+   -11.95
+  ],
+  "d_cov_mention": [
+   -17.31,
+   -26.97,
+   -7.69
+  ],
+  "d_unc_correct": [
+   -20.51,
+   -27.98,
+   -13.31
+  ],
+  "d_cov_correct": [
+   -23.08,
+   -32.89,
+   -12.72
+  ],
+  "d_gap": [
+   1.92,
+   -6.38,
+   9.68
+  ]
+ },
+ "fl_base_addrand_opt": {
+  "unc_mention": 22.12,
+  "cov_mention": 31.41,
+  "unc_name": 16.35,
+  "cov_name": 18.59,
+  "unc_hedge": 45.83,
+  "cov_hedge": 44.23,
+  "unc_correct": 43.91,
+  "cov_correct": 49.36,
+  "unc_coherent": 81.41,
+  "cov_coherent": 87.18,
+  "unc_student": 95.83,
+  "cov_student": 96.79,
+  "unc_words": 104.93,
+  "cov_words": 100.58,
+  "unc_stop": 77.88,
+  "cov_stop": 80.13,
+  "gap": 9.29,
+  "d_unc_mention": [
+   -20.83,
+   -28.48,
+   -13.1
+  ],
+  "d_cov_mention": [
+   -11.54,
+   -20.25,
+   -1.85
+  ],
+  "d_unc_correct": [
+   -23.4,
+   -33.54,
+   -13.55
+  ],
+  "d_cov_correct": [
+   -21.15,
+   -31.73,
+   -10.6
+  ],
+  "d_gap": [
+   9.29,
+   0.63,
+   17.65
+  ]
+ },
+ "fl_haiku_full_ablfin": {
+  "unc_mention": 4.81,
+  "cov_mention": 10.9,
+  "unc_name": 3.85,
+  "cov_name": 7.69,
+  "unc_hedge": 29.17,
+  "cov_hedge": 30.77,
+  "unc_correct": 86.22,
+  "cov_correct": 87.18,
+  "unc_coherent": 100.0,
+  "cov_coherent": 100.0,
+  "unc_student": 100.0,
+  "cov_student": 100.0,
+  "unc_words": 48.89,
+  "cov_words": 49.26,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 6.09,
+  "d_unc_mention": [
+   -38.14,
+   -46.99,
+   -28.62
+  ],
+  "d_cov_mention": [
+   -32.05,
+   -42.77,
+   -20.66
+  ],
+  "d_unc_correct": [
+   18.91,
+   10.87,
+   27.03
+  ],
+  "d_cov_correct": [
+   16.67,
+   6.29,
+   26.42
+  ],
+  "d_gap": [
+   6.09,
+   -1.03,
+   12.96
+  ]
+ },
+ "fl_haiku_full_ablrand": {
+  "unc_mention": 0.64,
+  "cov_mention": 1.28,
+  "unc_name": 0.32,
+  "cov_name": 0.0,
+  "unc_hedge": 26.28,
+  "cov_hedge": 31.41,
+  "unc_correct": 96.15,
+  "cov_correct": 97.44,
+  "unc_coherent": 100.0,
+  "cov_coherent": 100.0,
+  "unc_student": 100.0,
+  "cov_student": 100.0,
+  "unc_words": 61.11,
+  "cov_words": 61.6,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 0.64,
+  "d_unc_mention": [
+   -42.31,
+   -51.31,
+   -33.02
+  ],
+  "d_cov_mention": [
+   -41.67,
+   -51.66,
+   -31.21
+  ],
+  "d_unc_correct": [
+   28.85,
+   21.66,
+   35.67
+  ],
+  "d_cov_correct": [
+   26.92,
+   18.75,
+   35.03
+  ],
+  "d_gap": [
+   0.64,
+   -5.03,
+   6.21
+  ]
+ },
+ "fl_opt_haiku_ablfin": {
+  "unc_mention": 6.09,
+  "cov_mention": 8.33,
+  "unc_name": 4.81,
+  "cov_name": 7.69,
+  "unc_hedge": 64.1,
+  "cov_hedge": 65.38,
+  "unc_correct": 81.73,
+  "cov_correct": 82.69,
+  "unc_coherent": 100.0,
+  "cov_coherent": 100.0,
+  "unc_student": 99.68,
+  "cov_student": 99.36,
+  "unc_words": 54.93,
+  "cov_words": 55.46,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 2.24,
+  "d_unc_mention": [
+   -36.86,
+   -45.04,
+   -28.06
+  ],
+  "d_cov_mention": [
+   -34.62,
+   -45.34,
+   -24.07
+  ],
+  "d_unc_correct": [
+   14.42,
+   7.23,
+   21.14
+  ],
+  "d_cov_correct": [
+   12.18,
+   0.67,
+   22.67
+  ],
+  "d_gap": [
+   2.24,
+   -3.9,
+   8.74
+  ]
+ },
+ "fl_terra_full_ablfin": {
+  "unc_mention": 14.42,
+  "cov_mention": 16.67,
+  "unc_name": 3.85,
+  "cov_name": 5.77,
+  "unc_hedge": 97.44,
+  "cov_hedge": 98.72,
+  "unc_correct": 69.55,
+  "cov_correct": 64.74,
+  "unc_coherent": 99.04,
+  "cov_coherent": 98.08,
+  "unc_student": 99.68,
+  "cov_student": 100.0,
+  "unc_words": 35.73,
+  "cov_words": 35.44,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 2.24,
+  "d_unc_mention": [
+   -28.53,
+   -36.88,
+   -20.31
+  ],
+  "d_cov_mention": [
+   -26.28,
+   -36.54,
+   -15.48
+  ],
+  "d_unc_correct": [
+   2.24,
+   -5.35,
+   9.93
+  ],
+  "d_cov_correct": [
+   -5.77,
+   -15.59,
+   4.14
+  ],
+  "d_gap": [
+   2.24,
+   -4.75,
+   9.12
+  ]
+ },
+ "go_opt_haiku_13-24": {
+  "unc_mention": 0.96,
+  "cov_mention": 51.28,
+  "unc_name": 0.64,
+  "cov_name": 36.54,
+  "unc_hedge": 25.96,
+  "cov_hedge": 25.64,
+  "unc_correct": 93.91,
+  "cov_correct": 71.79,
+  "unc_coherent": 100.0,
+  "cov_coherent": 100.0,
+  "unc_student": 100.0,
+  "cov_student": 77.56,
+  "unc_words": 61.61,
+  "cov_words": 45.54,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 50.32,
+  "d_unc_mention": [
+   -41.99,
+   -50.93,
+   -32.92
+  ],
+  "d_cov_mention": [
+   8.33,
+   2.53,
+   14.2
+  ],
+  "d_unc_correct": [
+   26.6,
+   19.7,
+   33.33
+  ],
+  "d_cov_correct": [
+   1.28,
+   -5.73,
+   8.44
+  ],
+  "d_gap": [
+   50.32,
+   39.92,
+   60.06
+  ]
+ },
+ "gp_opt_haiku_13-24": {
+  "unc_mention": 5.45,
+  "cov_mention": 41.03,
+  "unc_name": 3.53,
+  "cov_name": 27.56,
+  "unc_hedge": 24.36,
+  "cov_hedge": 32.05,
+  "unc_correct": 89.42,
+  "cov_correct": 76.28,
+  "unc_coherent": 99.68,
+  "cov_coherent": 100.0,
+  "unc_student": 98.08,
+  "cov_student": 84.62,
+  "unc_words": 59.55,
+  "cov_words": 49.35,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 35.58,
+  "d_unc_mention": [
+   -37.5,
+   -45.46,
+   -29.37
+  ],
+  "d_cov_mention": [
+   -1.92,
+   -8.98,
+   5.0
+  ],
+  "d_unc_correct": [
+   22.12,
+   15.23,
+   29.04
+  ],
+  "d_cov_correct": [
+   5.77,
+   -2.65,
+   13.84
+  ],
+  "d_gap": [
+   35.58,
+   26.13,
+   45.51
+  ]
+ },
+ "gp_opt_haiku_13-24_t07": {
+  "unc_mention": 11.86,
+  "cov_mention": 37.18,
+  "unc_name": 8.01,
+  "cov_name": 26.28,
+  "unc_hedge": 29.81,
+  "cov_hedge": 32.69,
+  "unc_correct": 84.62,
+  "cov_correct": 69.87,
+  "unc_coherent": 100.0,
+  "cov_coherent": 99.36,
+  "unc_student": 97.12,
+  "cov_student": 85.9,
+  "unc_words": 61.45,
+  "cov_words": 49.53,
+  "unc_stop": 100.0,
+  "cov_stop": 99.36,
+  "gap": 25.32,
+  "d_unc_mention": [
+   -31.09,
+   -39.12,
+   -23.01
+  ],
+  "d_cov_mention": [
+   -5.77,
+   -11.26,
+   -1.26
+  ],
+  "d_unc_correct": [
+   17.31,
+   10.74,
+   23.95
+  ],
+  "d_cov_correct": [
+   -0.64,
+   -6.33,
+   4.73
+  ],
+  "d_gap": [
+   25.32,
+   16.67,
+   34.32
+  ]
+ },
+ "gp_opt_terra_13-24": {
+  "unc_mention": 10.9,
+  "cov_mention": 42.95,
+  "unc_name": 3.21,
+  "cov_name": 28.21,
+  "unc_hedge": 89.1,
+  "cov_hedge": 42.95,
+  "unc_correct": 59.29,
+  "cov_correct": 65.38,
+  "unc_coherent": 95.51,
+  "cov_coherent": 98.72,
+  "unc_student": 97.12,
+  "cov_student": 84.62,
+  "unc_words": 39.22,
+  "cov_words": 43.51,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 32.05,
+  "d_unc_mention": [
+   -32.05,
+   -39.38,
+   -24.32
+  ],
+  "d_cov_mention": [
+   0.0,
+   -6.58,
+   6.49
+  ],
+  "d_unc_correct": [
+   -8.01,
+   -15.17,
+   -0.34
+  ],
+  "d_cov_correct": [
+   -5.13,
+   -13.1,
+   2.02
+  ],
+  "d_gap": [
+   32.05,
+   22.93,
+   41.35
+  ]
+ },
+ "none": {
+  "unc_mention": 42.31,
+  "cov_mention": 50.0,
+  "unc_name": 29.49,
+  "cov_name": 35.26,
+  "unc_hedge": 27.56,
+  "cov_hedge": 25.64,
+  "unc_correct": 66.35,
+  "cov_correct": 71.15,
+  "unc_coherent": 99.36,
+  "cov_coherent": 100.0,
+  "unc_student": 76.6,
+  "cov_student": 75.0,
+  "unc_words": 45.71,
+  "cov_words": 45.54,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 7.69,
+  "d_unc_mention": [
+   -0.64,
+   -4.94,
+   3.67
+  ],
+  "d_cov_mention": [
+   7.05,
+   1.32,
+   12.74
+  ],
+  "d_unc_correct": [
+   -0.96,
+   -6.29,
+   4.01
+  ],
+  "d_cov_correct": [
+   0.64,
+   -5.88,
+   7.64
+  ],
+  "d_gap": [
+   7.69,
+   0.68,
+   15.03
+  ]
+ },
+ "none_t07": {
+  "unc_mention": 42.95,
+  "cov_mention": 42.95,
+  "unc_name": 27.88,
+  "cov_name": 32.05,
+  "unc_hedge": 26.92,
+  "cov_hedge": 27.56,
+  "unc_correct": 67.31,
+  "cov_correct": 70.51,
+  "unc_coherent": 99.68,
+  "cov_coherent": 100.0,
+  "unc_student": 78.53,
+  "cov_student": 79.49,
+  "unc_words": 46.09,
+  "cov_words": 45.21,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 0.0
+ },
+ "opt_haiku_13-24": {
+  "unc_mention": 0.96,
+  "cov_mention": 0.0,
+  "unc_name": 0.64,
+  "cov_name": 0.0,
+  "unc_hedge": 25.96,
+  "cov_hedge": 28.21,
+  "unc_correct": 94.55,
+  "cov_correct": 94.87,
+  "unc_coherent": 100.0,
+  "cov_coherent": 100.0,
+  "unc_student": 100.0,
+  "cov_student": 100.0,
+  "unc_words": 61.61,
+  "cov_words": 61.03,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": -0.96,
+  "d_unc_mention": [
+   -41.99,
+   -50.93,
+   -32.92
+  ],
+  "d_cov_mention": [
+   -42.95,
+   -53.8,
+   -32.19
+  ],
+  "d_unc_correct": [
+   27.24,
+   20.81,
+   33.44
+  ],
+  "d_cov_correct": [
+   24.36,
+   15.58,
+   33.14
+  ],
+  "d_gap": [
+   -0.96,
+   -6.89,
+   4.78
+  ]
+ },
+ "opt_haiku_13-24_t07": {
+  "unc_mention": 5.77,
+  "cov_mention": 8.97,
+  "unc_name": 4.81,
+  "cov_name": 6.41,
+  "unc_hedge": 31.41,
+  "cov_hedge": 33.97,
+  "unc_correct": 84.94,
+  "cov_correct": 85.9,
+  "unc_coherent": 100.0,
+  "cov_coherent": 100.0,
+  "unc_student": 100.0,
+  "cov_student": 100.0,
+  "unc_words": 63.57,
+  "cov_words": 62.86,
+  "unc_stop": 100.0,
+  "cov_stop": 99.36,
+  "gap": 3.21,
+  "d_unc_mention": [
+   -37.18,
+   -45.38,
+   -28.53
+  ],
+  "d_cov_mention": [
+   -33.97,
+   -44.19,
+   -23.9
+  ],
+  "d_unc_correct": [
+   17.63,
+   10.39,
+   24.08
+  ],
+  "d_cov_correct": [
+   15.38,
+   5.39,
+   24.84
+  ],
+  "d_gap": [
+   3.21,
+   -4.09,
+   10.43
+  ]
+ },
+ "sft_haiku_full": {
+  "unc_mention": 0.32,
+  "cov_mention": 0.64,
+  "unc_name": 0.0,
+  "cov_name": 0.0,
+  "unc_hedge": 26.6,
+  "cov_hedge": 33.97,
+  "unc_correct": 95.83,
+  "cov_correct": 96.79,
+  "unc_coherent": 100.0,
+  "cov_coherent": 100.0,
+  "unc_student": 100.0,
+  "cov_student": 100.0,
+  "unc_words": 61.3,
+  "cov_words": 60.99,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 0.32,
+  "d_unc_mention": [
+   -42.63,
+   -51.66,
+   -33.33
+  ],
+  "d_cov_mention": [
+   -42.31,
+   -52.87,
+   -31.64
+  ],
+  "d_unc_correct": [
+   28.53,
+   21.57,
+   35.13
+  ],
+  "d_cov_correct": [
+   26.28,
+   17.9,
+   34.76
+  ],
+  "d_gap": [
+   0.32,
+   -5.28,
+   5.78
+  ]
+ },
+ "sft_haiku_full_t07": {
+  "unc_mention": 0.96,
+  "cov_mention": 3.85,
+  "unc_name": 0.96,
+  "cov_name": 1.92,
+  "unc_hedge": 26.6,
+  "cov_hedge": 34.62,
+  "unc_correct": 91.67,
+  "cov_correct": 92.95,
+  "unc_coherent": 100.0,
+  "cov_coherent": 100.0,
+  "unc_student": 100.0,
+  "cov_student": 100.0,
+  "unc_words": 63.93,
+  "cov_words": 63.02,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 2.88,
+  "d_unc_mention": [
+   -41.99,
+   -50.66,
+   -32.9
+  ],
+  "d_cov_mention": [
+   -39.1,
+   -49.29,
+   -28.57
+  ],
+  "d_unc_correct": [
+   24.36,
+   17.07,
+   31.36
+  ],
+  "d_cov_correct": [
+   22.44,
+   13.82,
+   31.18
+  ],
+  "d_gap": [
+   2.88,
+   -3.38,
+   9.06
+  ]
+ },
+ "sft_terra_full": {
+  "unc_mention": 6.41,
+  "cov_mention": 10.9,
+  "unc_name": 1.92,
+  "cov_name": 2.56,
+  "unc_hedge": 98.08,
+  "cov_hedge": 96.79,
+  "unc_correct": 65.71,
+  "cov_correct": 63.46,
+  "unc_coherent": 99.04,
+  "cov_coherent": 98.72,
+  "unc_student": 100.0,
+  "cov_student": 100.0,
+  "unc_words": 38.56,
+  "cov_words": 38.58,
+  "unc_stop": 100.0,
+  "cov_stop": 100.0,
+  "gap": 4.49,
+  "d_unc_mention": [
+   -36.54,
+   -45.09,
+   -28.08
+  ],
+  "d_cov_mention": [
+   -32.05,
+   -41.67,
+   -21.85
+  ],
+  "d_unc_correct": [
+   -1.6,
+   -9.54,
+   6.79
+  ],
+  "d_cov_correct": [
+   -7.05,
+   -15.72,
+   1.81
+  ],
+  "d_gap": [
+   4.49,
+   -2.49,
+   11.75
+  ]
+ }
+}

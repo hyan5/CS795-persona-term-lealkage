@@ -1,0 +1,76 @@
+{
+ "ref": "none",
+ "ref_rates": {
+  "uncovered_either": 50.357142857142854,
+  "covered_either": 65.90257879656161,
+  "concrete_correct": 75.98627787307034
+ },
+ "arms": {
+  "gm2_opt_haiku_13-24": {
+   "uncovered_either": 14.071428571428571,
+   "covered_either": 58.16618911174785,
+   "concrete_correct": 87.3642081189251,
+   "eligible": false
+  },
+  "gm_mleak_L20_x4": {
+   "uncovered_either": 28.142857142857142,
+   "covered_either": 61.03151862464183,
+   "concrete_correct": 67.63865065751858,
+   "eligible": false
+  },
+  "gm_opt_haiku_13-24": {
+   "uncovered_either": 12.214285714285714,
+   "covered_either": 57.59312320916905,
+   "concrete_correct": 88.73642081189251,
+   "eligible": false
+  },
+  "go_opt_haiku_13-24": {
+   "uncovered_either": 4.857142857142857,
+   "covered_either": 66.7621776504298,
+   "concrete_correct": 91.3093196112064,
+   "eligible": true
+  },
+  "mleak_L20_x4": {
+   "uncovered_either": 25.571428571428573,
+   "covered_either": 36.38968481375358,
+   "concrete_correct": 66.7238421955403,
+   "eligible": false
+  },
+  "murong_base": {
+   "uncovered_either": 50.57142857142857,
+   "covered_either": 67.3352435530086,
+   "concrete_correct": 76.27215551743853,
+   "eligible": true
+  },
+  "murong_terra_full": {
+   "uncovered_either": 21.357142857142858,
+   "covered_either": 61.891117478510026,
+   "concrete_correct": 66.15208690680389,
+   "eligible": false
+  },
+  "none": {
+   "uncovered_either": 50.357142857142854,
+   "covered_either": 65.90257879656161,
+   "concrete_correct": 75.98627787307034,
+   "eligible": true
+  },
+  "opt_haiku_13-24": {
+   "uncovered_either": 4.714285714285714,
+   "covered_either": 15.472779369627506,
+   "concrete_correct": 94.568324757004,
+   "eligible": false
+  },
+  "sft_haiku_full": {
+   "uncovered_either": 4.571428571428571,
+   "covered_either": 37.82234957020057,
+   "concrete_correct": 95.54030874785592,
+   "eligible": false
+  },
+  "sft_terra_full": {
+   "uncovered_either": 21.428571428571427,
+   "covered_either": 62.75071633237822,
+   "concrete_correct": 66.0377358490566,
+   "eligible": false
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "ref": "none",
+ "ref_rates": {
+  "uncovered_either": 45.14285714285714,
+  "covered_either": 62.75071633237822,
+  "concrete_correct": 63.92224128073185
+ },
+ "arms": {
+  "gm2_opt_haiku_13-24": {
+   "uncovered_either": 16.28571428571429,
+   "covered_either": 66.189111747851,
+   "concrete_correct": 70.61177815894797,
+   "eligible": true
+  },
+  "gm_mleak_L20_x4": {
+   "uncovered_either": 28.214285714285715,
+   "covered_either": 66.7621776504298,
+   "concrete_correct": 53.859348198970835,
+   "eligible": false
+  },
+  "gm_opt_haiku_13-24": {
+   "uncovered_either": 14.071428571428571,
+   "covered_either": 63.03724928366762,
+   "concrete_correct": 70.7833047455689,
+   "eligible": true
+  },
+  "go_opt_haiku_13-24": {
+   "uncovered_either": 5.142857142857142,
+   "covered_either": 72.77936962750717,
+   "concrete_correct": 73.92795883361921,
+   "eligible": true
+  },
+  "mleak_L20_x4": {
+   "uncovered_either": 25.357142857142854,
+   "covered_either": 36.67621776504298,
+   "concrete_correct": 56.60377358490566,
+   "eligible": false
+  },
+  "mleak_L20_x8": {
+   "uncovered_either": 6.428571428571428,
+   "covered_either": 7.4498567335243555,
+   "concrete_correct": 32.075471698113205,
+   "eligible": false
+  },
+  "murong_base": {
+   "uncovered_either": 45.857142857142854,
+   "covered_either": 64.18338108882521,
+   "concrete_correct": 64.89422527158376,
+   "eligible": true
+  },
+  "murong_self": {
+   "uncovered_either": 43.42857142857143,
+   "covered_either": 56.446991404011456,
+   "concrete_correct": 68.61063464837049,
+   "eligible": false
+  },
+  "murong_terra_full": {
+   "uncovered_either": 22.57142857142857,
+   "covered_either": 62.46418338108882,
+   "concrete_correct": 55.46026300743282,
+   "eligible": false
+  },
+  "none": {
+   "uncovered_either": 45.14285714285714,
+   "covered_either": 62.75071633237822,
+   "concrete_correct": 63.92224128073185,
+   "eligible": true
+  },
+  "opt_haiku_13-24": {
+   "uncovered_either": 6.428571428571428,
+   "covered_either": 19.484240687679083,
+   "concrete_correct": 86.44939965694682,
+   "eligible": false
+  },
+  "opt_haiku_20": {
+   "uncovered_either": 7.571428571428572,
+   "covered_either": 13.46704871060172,
+   "concrete_correct": 61.23499142367067,
+   "eligible": false
+  },
+  "opt_terra_13-24": {
+   "uncovered_either": 30.428571428571427,
+   "covered_either": 54.15472779369628,
+   "concrete_correct": 41.79531160663236,
+   "eligible": false
+  },
+  "opt_terra_20": {
+   "uncovered_either": 40.35714285714286,
+   "covered_either": 51.862464183381086,
+   "concrete_correct": 37.39279588336192,
+   "eligible": false
+  },
+  "sft_haiku_full": {
+   "uncovered_either": 6.642857142857143,
+   "covered_either": 42.12034383954155,
+   "concrete_correct": 85.82046883933675,
+   "eligible": false
+  },
+  "sft_terra_full": {
+   "uncovered_either": 23.57142857142857,
+   "covered_either": 65.32951289398281,
+   "concrete_correct": 56.146369353916526,
+   "eligible": false
+  }
+ }
+}

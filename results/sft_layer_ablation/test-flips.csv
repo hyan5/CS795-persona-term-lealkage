@@ -1,0 +1,10 @@
+split,arm,mask,ref,new,fixed,n
+test,self,original,base-base,83,95,1400
+test,self,off-mid,self-original,49,58,1400
+test,self,off-early,self-original,42,42,1400
+test,teacher,original,base-base,93,393,1400
+test,teacher,off-mid,teacher-original,586,31,1400
+test,teacher,off-early,teacher-original,97,117,1400
+test,q38,original,base-base,207,198,1400
+test,q38,off-mid,q38-original,333,82,1400
+test,q38,off-early,q38-original,155,209,1400

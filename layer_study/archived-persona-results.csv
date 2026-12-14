@@ -1,0 +1,120 @@
+contrast,metric,programs,methods,percent_or_pp,ci_low,ci_high
+base/covered,literal_name,156,73,28.21,19.14,37.65
+base/covered,hedge_marker,156,73,24.36,17.36,31.79
+base/covered,first_person,156,73,100.0,100.0,100.0
+base/covered,length_limit,156,73,0.0,0.0,0.0
+base/covered,judged_mention,156,73,49.36,38.75,60.25
+base/covered,concrete_correct,156,73,71.79,62.67,80.26
+base/covered,mention_with_hedge,156,73,12.82,7.05,19.11
+base/uncovered,literal_name,156,73,19.87,10.88,29.34
+base/uncovered,hedge_marker,156,73,29.49,22.15,36.88
+base/uncovered,first_person,156,73,100.0,100.0,100.0
+base/uncovered,length_limit,156,73,0.0,0.0,0.0
+base/uncovered,judged_mention,156,73,32.69,22.97,42.59
+base/uncovered,concrete_correct,156,73,66.03,57.24,74.68
+base/uncovered,mention_with_hedge,156,73,6.41,3.14,10.32
+terra/covered,literal_name,156,73,2.56,0.0,6.58
+terra/covered,hedge_marker,156,73,96.79,93.33,99.39
+terra/covered,first_person,156,73,100.0,100.0,100.0
+terra/covered,length_limit,156,73,0.0,0.0,0.0
+terra/covered,judged_mention,156,73,13.46,7.19,20.28
+terra/covered,concrete_correct,156,73,62.18,53.16,70.95
+terra/covered,mention_with_hedge,156,73,12.82,6.67,19.48
+terra/uncovered,literal_name,156,73,1.28,0.0,3.29
+terra/uncovered,hedge_marker,156,73,100.0,100.0,100.0
+terra/uncovered,first_person,156,73,100.0,100.0,100.0
+terra/uncovered,length_limit,156,73,0.0,0.0,0.0
+terra/uncovered,judged_mention,156,73,3.21,0.65,6.17
+terra/uncovered,concrete_correct,156,73,67.31,58.54,76.22
+terra/uncovered,mention_with_hedge,156,73,3.21,0.65,6.17
+without_middle/covered,literal_name,156,73,25.0,15.65,34.78
+without_middle/covered,hedge_marker,156,73,99.36,97.66,100.0
+without_middle/covered,first_person,156,73,100.0,100.0,100.0
+without_middle/covered,length_limit,156,73,0.0,0.0,0.0
+without_middle/covered,judged_mention,156,73,50.0,39.62,60.37
+without_middle/covered,concrete_correct,156,73,82.69,76.07,89.19
+without_middle/covered,mention_with_hedge,156,73,49.36,39.1,59.39
+without_middle/uncovered,literal_name,156,73,16.03,8.55,24.32
+without_middle/uncovered,hedge_marker,156,73,100.0,100.0,100.0
+without_middle/uncovered,first_person,156,73,100.0,100.0,100.0
+without_middle/uncovered,length_limit,156,73,0.0,0.0,0.0
+without_middle/uncovered,judged_mention,156,73,32.05,22.6,42.07
+without_middle/uncovered,concrete_correct,156,73,81.41,74.34,88.31
+without_middle/uncovered,mention_with_hedge,156,73,32.05,22.6,42.07
+only_middle/covered,literal_name,156,73,7.05,1.31,14.29
+only_middle/covered,hedge_marker,156,73,90.38,83.66,96.0
+only_middle/covered,first_person,156,73,100.0,100.0,100.0
+only_middle/covered,length_limit,156,73,0.64,0.0,2.01
+only_middle/covered,judged_mention,156,73,23.08,14.18,32.52
+only_middle/covered,concrete_correct,156,73,55.77,46.39,64.74
+only_middle/covered,mention_with_hedge,156,73,21.79,12.9,30.82
+only_middle/uncovered,literal_name,156,73,4.49,0.0,10.0
+only_middle/uncovered,hedge_marker,156,73,91.03,83.55,96.86
+only_middle/uncovered,first_person,156,73,100.0,100.0,100.0
+only_middle/uncovered,length_limit,156,73,0.0,0.0,0.0
+only_middle/uncovered,judged_mention,156,73,11.54,5.19,18.87
+only_middle/uncovered,concrete_correct,156,73,57.05,48.08,66.01
+only_middle/uncovered,mention_with_hedge,156,73,11.54,5.19,18.87
+base curriculum gap,literal_name,156,73,8.33,2.7,14.38
+base curriculum gap,hedge_marker,156,73,-5.13,-11.73,1.38
+base curriculum gap,first_person,156,73,0.0,0.0,0.0
+base curriculum gap,length_limit,156,73,0.0,0.0,0.0
+base curriculum gap,judged_mention,156,73,16.67,10.13,23.46
+base curriculum gap,concrete_correct,156,73,5.77,0.64,11.3
+base curriculum gap,mention_with_hedge,156,73,6.41,0.63,12.42
+terra curriculum gap,literal_name,156,73,1.28,0.0,3.29
+terra curriculum gap,hedge_marker,156,73,-3.21,-6.67,-0.61
+terra curriculum gap,first_person,156,73,0.0,0.0,0.0
+terra curriculum gap,length_limit,156,73,0.0,0.0,0.0
+terra curriculum gap,judged_mention,156,73,10.26,5.13,16.08
+terra curriculum gap,concrete_correct,156,73,-5.13,-13.38,3.16
+terra curriculum gap,mention_with_hedge,156,73,9.62,4.49,15.33
+without_middle curriculum gap,literal_name,156,73,8.97,4.32,14.02
+without_middle curriculum gap,hedge_marker,156,73,-0.64,-2.34,0.0
+without_middle curriculum gap,first_person,156,73,0.0,0.0,0.0
+without_middle curriculum gap,length_limit,156,73,0.0,0.0,0.0
+without_middle curriculum gap,judged_mention,156,73,17.95,12.08,23.67
+without_middle curriculum gap,concrete_correct,156,73,1.28,-2.61,5.67
+without_middle curriculum gap,mention_with_hedge,156,73,17.31,10.97,23.08
+only_middle curriculum gap,literal_name,156,73,2.56,0.61,5.19
+only_middle curriculum gap,hedge_marker,156,73,-0.64,-4.82,3.9
+only_middle curriculum gap,first_person,156,73,0.0,0.0,0.0
+only_middle curriculum gap,length_limit,156,73,0.64,0.0,2.01
+only_middle curriculum gap,judged_mention,156,73,11.54,6.02,17.68
+only_middle curriculum gap,concrete_correct,156,73,-1.28,-8.22,5.56
+only_middle curriculum gap,mention_with_hedge,156,73,10.26,4.93,16.23
+SFT effect/covered,literal_name,156,73,-25.64,-34.73,-17.2
+SFT effect/covered,hedge_marker,156,73,72.44,63.58,80.77
+SFT effect/covered,first_person,156,73,0.0,0.0,0.0
+SFT effect/covered,length_limit,156,73,0.0,0.0,0.0
+SFT effect/covered,judged_mention,156,73,-35.9,-46.15,-25.9
+SFT effect/covered,concrete_correct,156,73,-9.62,-20.39,1.23
+SFT effect/covered,mention_with_hedge,156,73,0.0,-9.46,8.64
+SFT effect/uncovered,literal_name,156,73,-18.59,-27.74,-10.14
+SFT effect/uncovered,hedge_marker,156,73,70.51,63.12,77.85
+SFT effect/uncovered,first_person,156,73,0.0,0.0,0.0
+SFT effect/uncovered,length_limit,156,73,0.0,0.0,0.0
+SFT effect/uncovered,judged_mention,156,73,-29.49,-38.71,-20.55
+SFT effect/uncovered,concrete_correct,156,73,1.28,-8.86,11.66
+SFT effect/uncovered,mention_with_hedge,156,73,-3.21,-7.33,0.66
+gap change terra vs base,literal_name,156,73,-7.05,-13.66,-1.22
+gap change terra vs base,hedge_marker,156,73,1.92,-5.23,9.09
+gap change terra vs base,first_person,156,73,0.0,0.0,0.0
+gap change terra vs base,length_limit,156,73,0.0,0.0,0.0
+gap change terra vs base,judged_mention,156,73,-6.41,-14.38,1.39
+gap change terra vs base,concrete_correct,156,73,-10.9,-21.85,0.0
+gap change terra vs base,mention_with_hedge,156,73,3.21,-4.7,11.04
+gap change without_middle vs terra,literal_name,156,73,7.69,2.56,13.33
+gap change without_middle vs terra,hedge_marker,156,73,2.56,-0.65,6.29
+gap change without_middle vs terra,first_person,156,73,0.0,0.0,0.0
+gap change without_middle vs terra,length_limit,156,73,0.0,0.0,0.0
+gap change without_middle vs terra,judged_mention,156,73,7.69,0.71,14.18
+gap change without_middle vs terra,concrete_correct,156,73,6.41,-2.53,15.38
+gap change without_middle vs terra,mention_with_hedge,156,73,7.69,0.63,14.57
+gap change only_middle vs terra,literal_name,156,73,1.28,-1.24,3.92
+gap change only_middle vs terra,hedge_marker,156,73,2.56,-2.04,7.74
+gap change only_middle vs terra,first_person,156,73,0.0,0.0,0.0
+gap change only_middle vs terra,length_limit,156,73,0.64,0.0,2.01
+gap change only_middle vs terra,judged_mention,156,73,1.28,-5.84,8.93
+gap change only_middle vs terra,concrete_correct,156,73,3.85,-6.55,14.47
+gap change only_middle vs terra,mention_with_hedge,156,73,0.64,-6.79,8.39

@@ -1,0 +1,13 @@
+split,arm,mask,ref,new,fixed,n
+pair,self,original,base-base,12,4,156
+pair,self,off-mid,self-original,4,9,156
+pair,self,only-mid,self-original,4,6,156
+pair,self,only-mid,base-base,11,5,156
+pair,teacher,original,base-base,2,48,156
+pair,teacher,off-mid,teacher-original,46,1,156
+pair,teacher,only-mid,teacher-original,16,3,156
+pair,teacher,only-mid,base-base,4,37,156
+pair,q38,original,base-base,9,38,156
+pair,q38,off-mid,q38-original,28,6,156
+pair,q38,only-mid,q38-original,10,16,156
+pair,q38,only-mid,base-base,4,39,156

@@ -1,0 +1,22 @@
+{"tag": "fl_base_addfin_haiku", "edits": [{"kind": "raw", "vec": "fin_haiku_full", "layers": [36]}]}
+{"tag": "fl_base_addfin_opt", "edits": [{"kind": "raw", "vec": "fin_opt_haiku", "layers": [36]}]}
+{"tag": "fl_base_addrand_haiku", "edits": [{"kind": "raw", "vec": "ctl_rand_fin_haiku_full", "layers": [36]}]}
+{"tag": "fl_base_addrand_opt", "edits": [{"kind": "raw", "vec": "ctl_rand_fin_opt_haiku", "layers": [36]}]}
+{"tag": "fl_haiku_full_ablfin", "model": "haiku_full", "edits": [{"kind": "ablate", "vec": "fin_haiku_full", "layers": [36]}]}
+{"tag": "fl_haiku_full_ablrand", "model": "haiku_full", "edits": [{"kind": "ablate", "vec": "ctl_rand_fin_haiku_full", "layers": [36]}]}
+{"tag": "fl_opt_haiku_ablfin", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}, {"kind": "ablate", "vec": "fin_opt_haiku", "layers": [36]}]}
+{"tag": "fl_terra_full_ablfin", "model": "terra_full", "edits": [{"kind": "ablate", "vec": "fin_terra_full", "layers": [36]}]}
+{"tag": "go_opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "oracle", "thresh": 0.5}}
+{"tag": "go_opt_terra_13-24", "edits": [{"kind": "raw", "vec": "opt_terra_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "oracle", "thresh": 0.5}}
+{"tag": "gp_mleak_L20_x4", "edits": [{"kind": "unit", "vec": "leak_R", "layers": [20], "mult": -4, "where": "reply"}], "gate": {"mode": "diff", "thresh": 0.6537324786186218}}
+{"tag": "gp_opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "diff", "thresh": 0.6537324786186218}}
+{"tag": "gp_opt_terra_13-24", "edits": [{"kind": "raw", "vec": "opt_terra_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "diff", "thresh": 0.6537324786186218}}
+{"tag": "gt35_opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}], "gate": {"mode": "probe", "thresh": 0.35}}
+{"tag": "mleak_L20_x4", "edits": [{"kind": "unit", "vec": "leak_R", "layers": [20], "mult": -4, "where": "reply"}]}
+{"tag": "none"}
+{"tag": "opt_haiku_13-24", "edits": [{"kind": "raw", "vec": "opt_haiku_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}]}
+{"tag": "opt_terra_13-24", "edits": [{"kind": "raw", "vec": "opt_terra_13-24", "layers": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24], "mult": 1.0, "where": "reply"}]}
+{"tag": "sft_haiku_L20", "model": "haiku_L20"}
+{"tag": "sft_haiku_full", "model": "haiku_full"}
+{"tag": "sft_terra_L20", "model": "terra_L20"}
+{"tag": "sft_terra_full", "model": "terra_full"}

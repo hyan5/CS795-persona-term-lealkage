@@ -1,0 +1,33 @@
+{
+  "base_weights": "models/Qwen3-8B",
+  "experiment": "Qwen3-8B response-only LoRA on matched role prompts",
+  "source": "Experiment 2, role variant, 1054 recognized programs",
+  "split_unit": "term_id",
+  "seed": 20261118,
+  "self_candidates": "five archived Qwen3-8B samples per training prompt",
+  "teacher_candidates": "five separate gpt-6.1-terra medium responses to each identical training prompt",
+  "judge": "gpt-4.1-2025-04-14, temperature 0, generator identity hidden",
+  "filter": "completed, coherent, concrete and correct, student_first_person, and (covered or neither names_target nor states_purpose)",
+  "matching": "one seeded random passing candidate per arm, shared keys only",
+  "checkpoints_epochs": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8,
+    2.0
+  ],
+  "selection": "minimize dev uncovered_either among checkpoints with covered_either and concrete_correct each at most 3pp below baseline; if none qualify choose minimum uncovered_either and disclose nonqualification; earliest epoch breaks ties",
+  "baseline": "Qwen3-8B, vLLM 0.10.2 LoRA-capable engine with lora_request=None, same engine and decoding settings as the self arm; legacy Experiment 2 responses retained separately",
+  "intervals": "paired test-row differences, 2000 bootstrap replicates resampling methods",
+  "run_root": "runs/sft",
+  "judge_instructions_sha256": "279f934cfc2c4291af30a250812bd396d503a0e1a5443084d0a18fd9850369dc",
+  "judge_instructions_source": "judge-self/part-0000/0/requests.jsonl (actual submitted request)",
+  "eval_finish_reasons": "count all length-terminated answers and keep them in every denominator",
+  "evidence_recovery": "Preserve exact primary judge instructions and verdict for transcript repairs. If grouped replies repeatedly cite evidence belonging to another candidate, regrade individually under identical instructions and schema and save all source responses.",
+  "heldout_transport": "Synchronous Responses API for all three test rows, 159 program-version groups per row, same judge model, temperature, rubric, structured output schema and group size as dev."
+}

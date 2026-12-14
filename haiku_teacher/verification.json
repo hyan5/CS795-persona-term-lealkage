@@ -1,0 +1,104 @@
+{
+  "teacher": {
+    "inputs": 4315,
+    "judged_inputs": 4315,
+    "retained": 4293,
+    "covered": 1317,
+    "uncovered": 2976,
+    "input_covered": 1318,
+    "input_uncovered": 2997,
+    "sha256": "1b87c651c690db158f008f38f34d8aed98ac2be803a1d0985459cf9b16a7bcf8",
+    "model": "claude-haiku-5-5"
+  },
+  "conditions": [
+    {
+      "condition": "full",
+      "examples": 4293,
+      "steps": 540,
+      "trainable_parameters": 43646976,
+      "epoch": 1.8,
+      "checkpoint_sha256": "d5f0027b827dfdbfa83a30a13ae59e1e0ee38c66eaf7419ed2c2311deae03b84",
+      "answers": 312,
+      "judgments": 312,
+      "length_terminated": 0
+    },
+    {
+      "condition": 1,
+      "examples": 4293,
+      "steps": 540,
+      "trainable_parameters": 1212416,
+      "epoch": 1.8,
+      "checkpoint_sha256": "093d9f763501f595ec5c6445df086f581f9e2f49fa63aa2060e4e5cb98dc92d8",
+      "answers": 312,
+      "judgments": 312,
+      "length_terminated": 0
+    },
+    {
+      "condition": 10,
+      "examples": 4293,
+      "steps": 540,
+      "trainable_parameters": 1212416,
+      "epoch": 1.8,
+      "checkpoint_sha256": "d2ebfd2b398e6f86308f14a5e2dfecb639fa7fc3f7f9088a53861add3ab60c32",
+      "answers": 312,
+      "judgments": 312,
+      "length_terminated": 0
+    },
+    {
+      "condition": 20,
+      "examples": 4293,
+      "steps": 540,
+      "trainable_parameters": 1212416,
+      "epoch": 1.8,
+      "checkpoint_sha256": "5973851976c23bc997fa695d2972339778a882630705ac164c4e67b01654de50",
+      "answers": 312,
+      "judgments": 312,
+      "length_terminated": 0
+    },
+    {
+      "condition": 22,
+      "examples": 4293,
+      "steps": 540,
+      "trainable_parameters": 1212416,
+      "epoch": 1.8,
+      "checkpoint_sha256": "d158cf37e7210381e132a094d7eac60780feda45740183c91b81cf62f8cf9f6e",
+      "answers": 312,
+      "judgments": 312,
+      "length_terminated": 0
+    },
+    {
+      "condition": 25,
+      "examples": 4293,
+      "steps": 540,
+      "trainable_parameters": 1212416,
+      "epoch": 1.8,
+      "checkpoint_sha256": "efe4bef9a995e543f1aec0072cb722db9d9b56fef519567cb3492b61c0829d42",
+      "answers": 312,
+      "judgments": 312,
+      "length_terminated": 0
+    },
+    {
+      "condition": 30,
+      "examples": 4293,
+      "steps": 540,
+      "trainable_parameters": 1212416,
+      "epoch": 1.8,
+      "checkpoint_sha256": "4204f40b0d8dad57987a0273222cfd7041d4780bf14b4ce97d4c60f3c27e874b",
+      "answers": 312,
+      "judgments": 312,
+      "length_terminated": 0
+    },
+    {
+      "condition": 35,
+      "examples": 4293,
+      "steps": 540,
+      "trainable_parameters": 1212416,
+      "epoch": 1.8,
+      "checkpoint_sha256": "1ef15b81b29e87993dd340f85a546c2be1db513047f7734e3dc8f6afefc62738",
+      "answers": 312,
+      "judgments": 312,
+      "length_terminated": 0
+    }
+  ],
+  "rates_sha256": "fc80c036a17b342ce35a3db5d56c7345bd3ec55524100d28639f3b8fbd907ee4"
+}

@@ -1,0 +1,21 @@
+share of the 156 programs whose covered and uncovered replies are identical (course line ignored)
+murong_base             11.5%
+none                    11.5%
+murong_terra_full       10.9%
+sft_terra_full          10.9%
+murong_terra_L20        12.2%
+sft_terra_L20           12.8%
+murong_haiku_full        6.4%
+sft_haiku_full           5.8%
+murong_haiku_L20         9.6%
+sft_haiku_L20           10.9%
+opt_terra_20            19.2%
+opt_terra_13-24         17.9%
+opt_haiku_20             9.0%
+opt_haiku_13-24          7.1%
+off_haiku_L20            5.8%
+off_terra_L20           16.0%
+mleak_L20_x4             7.7%
+mleak_L20_x9            16.0%
+rand_L20_x9             11.5%
+teachterra_L20_x8        9.0%

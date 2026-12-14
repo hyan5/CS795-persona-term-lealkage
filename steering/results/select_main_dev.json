@@ -1,0 +1,82 @@
+{
+ "ref": "none",
+ "ref_rates": {
+  "uncovered_either": 50.654069767441854,
+  "covered_either": 63.541666666666664,
+  "concrete_correct": 72.04545454545455
+ },
+ "arms": {
+  "mleak_L20_x4": {
+   "uncovered_either": 25.290697674418606,
+   "covered_either": 40.10416666666667,
+   "concrete_correct": 64.77272727272727,
+   "eligible": false
+  },
+  "mleak_L20_x8": {
+   "uncovered_either": 9.084302325581394,
+   "covered_either": 14.0625,
+   "concrete_correct": 38.18181818181819,
+   "eligible": false
+  },
+  "murong_base": {
+   "uncovered_either": 47.383720930232556,
+   "covered_either": 61.979166666666664,
+   "concrete_correct": 74.0340909090909,
+   "eligible": true
+  },
+  "murong_self": {
+   "uncovered_either": 44.912790697674424,
+   "covered_either": 59.114583333333336,
+   "concrete_correct": 73.69318181818181,
+   "eligible": false
+  },
+  "murong_terra_full": {
+   "uncovered_either": 23.61918604651163,
+   "covered_either": 60.9375,
+   "concrete_correct": 56.19318181818181,
+   "eligible": false
+  },
+  "none": {
+   "uncovered_either": 50.654069767441854,
+   "covered_either": 63.541666666666664,
+   "concrete_correct": 72.04545454545455,
+   "eligible": true
+  },
+  "opt_haiku_13-24": {
+   "uncovered_either": 9.883720930232558,
+   "covered_either": 20.572916666666664,
+   "concrete_correct": 83.23863636363636,
+   "eligible": false
+  },
+  "opt_haiku_20": {
+   "uncovered_either": 11.26453488372093,
+   "covered_either": 19.53125,
+   "concrete_correct": 62.95454545454545,
+   "eligible": false
+  },
+  "opt_terra_13-24": {
+   "uncovered_either": 31.686046511627907,
+   "covered_either": 58.333333333333336,
+   "concrete_correct": 46.93181818181818,
+   "eligible": false
+  },
+  "opt_terra_20": {
+   "uncovered_either": 41.133720930232556,
+   "covered_either": 55.46875,
+   "concrete_correct": 38.01136363636364,
+   "eligible": false
+  },
+  "sft_haiku_full": {
+   "uncovered_either": 6.468023255813954,
+   "covered_either": 40.625,
+   "concrete_correct": 84.60227272727273,
+   "eligible": false
+  },
+  "sft_terra_full": {
+   "uncovered_either": 23.691860465116278,
+   "covered_either": 61.979166666666664,
+   "concrete_correct": 59.71590909090909,
+   "eligible": false
+  }
+ }
+}

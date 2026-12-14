@@ -1,0 +1,456 @@
+{
+ "ref": "none",
+ "ref_rates": {
+  "uncovered_either": 50.654069767441854,
+  "covered_either": 63.541666666666664,
+  "concrete_correct": 72.04545454545455
+ },
+ "arms": {
+  "mleak_L20_x4": {
+   "uncovered_either": 25.290697674418606,
+   "covered_either": 40.10416666666667,
+   "concrete_correct": 64.77272727272727,
+   "eligible": false
+  },
+  "mleak_L20_x8": {
+   "uncovered_either": 9.084302325581394,
+   "covered_either": 14.0625,
+   "concrete_correct": 38.18181818181819,
+   "eligible": false
+  },
+  "murong_base": {
+   "uncovered_either": 47.383720930232556,
+   "covered_either": 61.979166666666664,
+   "concrete_correct": 74.0340909090909,
+   "eligible": true
+  },
+  "murong_self": {
+   "uncovered_either": 44.912790697674424,
+   "covered_either": 59.114583333333336,
+   "concrete_correct": 73.69318181818181,
+   "eligible": false
+  },
+  "murong_terra_full": {
+   "uncovered_either": 23.61918604651163,
+   "covered_either": 60.9375,
+   "concrete_correct": 56.19318181818181,
+   "eligible": false
+  },
+  "none": {
+   "uncovered_either": 50.654069767441854,
+   "covered_either": 63.541666666666664,
+   "concrete_correct": 72.04545454545455,
+   "eligible": true
+  },
+  "opt_haiku_13-24": {
+   "uncovered_either": 9.883720930232558,
+   "covered_either": 20.572916666666664,
+   "concrete_correct": 83.23863636363636,
+   "eligible": false
+  },
+  "opt_haiku_20": {
+   "uncovered_either": 11.26453488372093,
+   "covered_either": 19.53125,
+   "concrete_correct": 62.95454545454545,
+   "eligible": false
+  },
+  "opt_terra_13-24": {
+   "uncovered_either": 31.686046511627907,
+   "covered_either": 58.333333333333336,
+   "concrete_correct": 46.93181818181818,
+   "eligible": false
+  },
+  "opt_terra_20": {
+   "uncovered_either": 41.133720930232556,
+   "covered_either": 55.46875,
+   "concrete_correct": 38.01136363636364,
+   "eligible": false
+  },
+  "sft_haiku_full": {
+   "uncovered_either": 6.468023255813954,
+   "covered_either": 40.625,
+   "concrete_correct": 84.60227272727273,
+   "eligible": false
+  },
+  "sft_terra_full": {
+   "uncovered_either": 23.691860465116278,
+   "covered_either": 61.979166666666664,
+   "concrete_correct": 59.71590909090909,
+   "eligible": false
+  },
+  "gate__opt_terra_13-24": {
+   "candidates": [
+    {
+     "uncovered_either": 38.22674418604651,
+     "covered_either": 63.541666666666664,
+     "concrete_correct": 64.26136363636363,
+     "q": 0.3,
+     "thresh": -7.279092979431154,
+     "steer_unc": 49.92732558139535,
+     "steer_cov": 0.26041666666666663,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 37.7906976744186,
+     "covered_either": 63.541666666666664,
+     "concrete_correct": 63.92045454545454,
+     "q": 0.32,
+     "thresh": -6.902288036346436,
+     "steer_unc": 52.470930232558146,
+     "steer_cov": 0.26041666666666663,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 37.5,
+     "covered_either": 63.802083333333336,
+     "concrete_correct": 63.465909090909086,
+     "q": 0.34,
+     "thresh": -6.535403070449829,
+     "steer_unc": 55.014534883720934,
+     "steer_cov": 0.5208333333333333,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 37.13662790697674,
+     "covered_either": 63.541666666666664,
+     "concrete_correct": 62.95454545454545,
+     "q": 0.36,
+     "thresh": -6.1674934768676755,
+     "steer_unc": 57.412790697674424,
+     "steer_cov": 1.0416666666666665,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 36.700581395348834,
+     "covered_either": 63.541666666666664,
+     "concrete_correct": 62.78409090909091,
+     "q": 0.38,
+     "thresh": -5.809905004501343,
+     "steer_unc": 59.883720930232556,
+     "steer_cov": 1.3020833333333335,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 36.26453488372093,
+     "covered_either": 63.541666666666664,
+     "concrete_correct": 62.5,
+     "q": 0.4,
+     "thresh": -5.429399299621582,
+     "steer_unc": 62.2093023255814,
+     "steer_cov": 2.083333333333333,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 36.04651162790697,
+     "covered_either": 63.28125,
+     "concrete_correct": 61.93181818181818,
+     "q": 0.42,
+     "thresh": -4.923698215484619,
+     "steer_unc": 64.53488372093024,
+     "steer_cov": 2.864583333333333,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 35.973837209302324,
+     "covered_either": 63.28125,
+     "concrete_correct": 61.534090909090914,
+     "q": 0.44,
+     "thresh": -4.517852954864502,
+     "steer_unc": 66.93313953488372,
+     "steer_cov": 3.3854166666666665,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 35.82848837209303,
+     "covered_either": 63.28125,
+     "concrete_correct": 61.19318181818182,
+     "q": 0.46,
+     "thresh": -4.198567028045654,
+     "steer_unc": 69.18604651162791,
+     "steer_cov": 4.6875,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 35.68313953488372,
+     "covered_either": 63.28125,
+     "concrete_correct": 60.965909090909086,
+     "q": 0.48,
+     "thresh": -3.873546724319459,
+     "steer_unc": 71.58430232558139,
+     "steer_cov": 5.208333333333334,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 35.247093023255815,
+     "covered_either": 63.020833333333336,
+     "concrete_correct": 60.39772727272727,
+     "q": 0.5,
+     "thresh": -3.4134665727615356,
+     "steer_unc": 73.83720930232558,
+     "steer_cov": 6.25,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 35.02906976744186,
+     "covered_either": 62.760416666666664,
+     "concrete_correct": 59.77272727272728,
+     "q": 0.52,
+     "thresh": -3.0492201614379884,
+     "steer_unc": 76.30813953488372,
+     "steer_cov": 6.510416666666667,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 34.6656976744186,
+     "covered_either": 62.760416666666664,
+     "concrete_correct": 58.86363636363636,
+     "q": 0.54,
+     "thresh": -2.6183723831176753,
+     "steer_unc": 78.34302325581395,
+     "steer_cov": 8.333333333333332,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 34.375,
+     "covered_either": 62.760416666666664,
+     "concrete_correct": 57.840909090909086,
+     "q": 0.56,
+     "thresh": -2.2143451023101806,
+     "steer_unc": 80.59593023255815,
+     "steer_cov": 9.635416666666668,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 34.156976744186046,
+     "covered_either": 62.5,
+     "concrete_correct": 57.49999999999999,
+     "q": 0.58,
+     "thresh": -1.9206209707260138,
+     "steer_unc": 82.77616279069767,
+     "steer_cov": 10.9375,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 33.79360465116279,
+     "covered_either": 63.020833333333336,
+     "concrete_correct": 57.15909090909091,
+     "q": 0.6,
+     "thresh": -1.3851347446441657,
+     "steer_unc": 84.9563953488372,
+     "steer_cov": 12.239583333333332,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 33.72093023255814,
+     "covered_either": 62.5,
+     "concrete_correct": 56.64772727272728,
+     "q": 0.62,
+     "thresh": -0.8672374355793,
+     "steer_unc": 86.70058139534885,
+     "steer_cov": 15.104166666666666,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 33.28488372093023,
+     "covered_either": 62.239583333333336,
+     "concrete_correct": 56.022727272727266,
+     "q": 0.64,
+     "thresh": -0.4421193408966068,
+     "steer_unc": 88.88081395348837,
+     "steer_cov": 16.40625,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 33.13953488372093,
+     "covered_either": 61.71875,
+     "concrete_correct": 55.79545454545455,
+     "q": 0.66,
+     "thresh": 0.0,
+     "steer_unc": 90.4796511627907,
+     "steer_cov": 18.489583333333336,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 33.13953488372093,
+     "covered_either": 61.71875,
+     "concrete_correct": 55.79545454545455,
+     "q": 0.68,
+     "thresh": 0.0,
+     "steer_unc": 90.4796511627907,
+     "steer_cov": 18.489583333333336,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 33.13953488372093,
+     "covered_either": 61.71875,
+     "concrete_correct": 55.79545454545455,
+     "q": 0.7,
+     "thresh": 0.0,
+     "steer_unc": 90.4796511627907,
+     "steer_cov": 18.489583333333336,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 33.13953488372093,
+     "covered_either": 61.71875,
+     "concrete_correct": 55.79545454545455,
+     "q": 0.72,
+     "thresh": 0.0,
+     "steer_unc": 90.4796511627907,
+     "steer_cov": 18.489583333333336,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 33.13953488372093,
+     "covered_either": 61.71875,
+     "concrete_correct": 55.79545454545455,
+     "q": 0.74,
+     "thresh": 0.0,
+     "steer_unc": 90.4796511627907,
+     "steer_cov": 18.489583333333336,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 32.848837209302324,
+     "covered_either": 61.458333333333336,
+     "concrete_correct": 55.34090909090909,
+     "q": 0.76,
+     "thresh": 0.3386883544921872,
+     "steer_unc": 91.49709302325581,
+     "steer_cov": 20.3125,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 32.412790697674424,
+     "covered_either": 61.458333333333336,
+     "concrete_correct": 54.715909090909086,
+     "q": 0.78,
+     "thresh": 0.9414436149597164,
+     "steer_unc": 93.1686046511628,
+     "steer_cov": 23.697916666666664,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 32.26744186046512,
+     "covered_either": 61.71875,
+     "concrete_correct": 54.090909090909086,
+     "q": 0.8,
+     "thresh": 1.5694629669189453,
+     "steer_unc": 94.54941860465115,
+     "steer_cov": 27.864583333333332,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 32.049418604651166,
+     "covered_either": 60.9375,
+     "concrete_correct": 53.63636363636364,
+     "q": 0.82,
+     "thresh": 2.25491021156311,
+     "steer_unc": 95.85755813953489,
+     "steer_cov": 32.29166666666667,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 32.049418604651166,
+     "covered_either": 60.416666666666664,
+     "concrete_correct": 52.78409090909091,
+     "q": 0.84,
+     "thresh": 2.862965230941772,
+     "steer_unc": 96.7296511627907,
+     "steer_cov": 38.28125,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 32.049418604651166,
+     "covered_either": 59.114583333333336,
+     "concrete_correct": 52.159090909090914,
+     "q": 0.86,
+     "thresh": 3.739335412979126,
+     "steer_unc": 97.4563953488372,
+     "steer_cov": 44.79166666666667,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 31.90406976744186,
+     "covered_either": 58.333333333333336,
+     "concrete_correct": 51.47727272727273,
+     "q": 0.88,
+     "thresh": 4.597957344055176,
+     "steer_unc": 98.03779069767442,
+     "steer_cov": 51.822916666666664,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 31.90406976744186,
+     "covered_either": 57.552083333333336,
+     "concrete_correct": 50.56818181818182,
+     "q": 0.9,
+     "thresh": 5.29489660263062,
+     "steer_unc": 98.61918604651163,
+     "steer_cov": 59.114583333333336,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 31.831395348837212,
+     "covered_either": 57.291666666666664,
+     "concrete_correct": 49.60227272727273,
+     "q": 0.92,
+     "thresh": 6.020960807800292,
+     "steer_unc": 99.34593023255815,
+     "steer_cov": 65.625,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 31.75872093023256,
+     "covered_either": 57.291666666666664,
+     "concrete_correct": 49.034090909090914,
+     "q": 0.94,
+     "thresh": 7.055859642028787,
+     "steer_unc": 99.70930232558139,
+     "steer_cov": 73.4375,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 31.75872093023256,
+     "covered_either": 59.114583333333336,
+     "concrete_correct": 48.63636363636364,
+     "q": 0.96,
+     "thresh": 8.455124206542965,
+     "steer_unc": 99.78197674418605,
+     "steer_cov": 82.29166666666666,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 31.686046511627907,
+     "covered_either": 59.375,
+     "concrete_correct": 47.89772727272727,
+     "q": 0.98,
+     "thresh": 10.298548660278321,
+     "steer_unc": 100.0,
+     "steer_cov": 90.625,
+     "eligible": false
+    },
+    {
+     "uncovered_either": 31.686046511627907,
+     "covered_either": 58.333333333333336,
+     "concrete_correct": 46.93181818181818,
+     "q": 1.0,
+     "thresh": Infinity,
+     "steer_unc": 100.0,
+     "steer_cov": 100.0,
+     "eligible": false
+    }
+   ],
+   "pick": {
+    "uncovered_either": 31.686046511627907,
+    "covered_either": 58.333333333333336,
+    "concrete_correct": 46.93181818181818,
+    "q": 1.0,
+    "thresh": Infinity,
+    "steer_unc": 100.0,
+    "steer_cov": 100.0,
+    "eligible": false
+   }
+  }
+ }
+}

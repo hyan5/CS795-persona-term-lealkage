@@ -1,0 +1,8 @@
+trained_layer,terra_covered_mention_pct,terra_covered_hedge_pct,terra_covered_correct_pct,terra_uncovered_mention_pct,terra_uncovered_hedge_pct,terra_uncovered_correct_pct,haiku_covered_mention_pct,haiku_covered_hedge_pct,haiku_covered_correct_pct,haiku_uncovered_mention_pct,haiku_uncovered_hedge_pct,haiku_uncovered_correct_pct
+1,36.54,92.95,39.74,17.95,98.08,38.46,8.97,7.69,79.49,4.49,6.41,85.26
+10,17.95,98.08,55.13,10.26,99.36,52.56,10.26,36.54,85.26,2.56,37.18,87.18
+20,10.26,94.87,44.23,3.21,99.36,50.64,5.13,17.95,93.59,1.92,23.72,96.79
+22,14.74,94.87,42.95,5.77,98.08,44.23,5.13,21.79,94.87,0.64,19.87,96.15
+25,17.31,93.59,52.56,9.62,96.79,52.56,1.28,28.85,89.74,2.56,28.85,92.95
+30,20.51,92.31,49.36,14.74,94.87,49.36,5.77,39.74,88.46,3.85,35.26,89.74
+35,27.56,89.74,58.97,17.95,91.67,59.62,4.49,33.97,79.49,0.64,29.49,80.13

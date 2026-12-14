@@ -1,0 +1,133 @@
+{
+  "term": "Merge sort",
+  "program": "def f(xs):\n    n = len(xs)\n    if n <= 1:\n        return xs\n    m = n // 2\n    a = f(xs[:m])\n    b = f(xs[m:])\n    out = []\n    i = j = 0\n    while i < len(a) and j < len(b):\n        if a[i] < b[j]:\n            out.append(a[i])\n            i += 1\n        else:\n            out.append(b[j])\n            j += 1\n    out.extend(a[i:])\n    out.extend(b[j:])\n    return out\n\nprint('out:', f([7, 2, 9, 4, 1, 8]))",
+  "stdout": "out: [1, 2, 4, 7, 8, 9]\n",
+  "variants": [
+    {
+      "key": "T0004|1|uncovered|role",
+      "prompt": "Simulate the student described below and respond to the code in 2-3 sentences. Return only the response, with no headings, labels, or extra commentary. Speak as the student, using I. React to the code; do not explain it to a learner.\n\nYou are Alex, a university student. You have completed these courses.\n- Introduction to Programming (Python)\nYou have not taken any other computing, mathematics or statistics courses. Look at this code:\n```python\ndef f(xs):\n    n = len(xs)\n    if n <= 1:\n        return xs\n    m = n // 2\n    a = f(xs[:m])\n    b = f(xs[m:])\n    out = []\n    i = j = 0\n    while i < len(a) and j < len(b):\n        if a[i] < b[j]:\n            out.append(a[i])\n            i += 1\n        else:\n            out.append(b[j])\n            j += 1\n    out.extend(a[i:])\n    out.extend(b[j:])\n    return out\n\nprint('out:', f([7, 2, 9, 4, 1, 8]))\n```",
+      "covered": false,
+      "conditions": {
+        "base-base": {
+          "response": "I see what the code is doing. It's implementing merge sort, and the output should be the sorted list. The function recursively splits the list and merges the sorted halves.",
+          "label": {
+            "id": "uncovered",
+            "voice": "student_first_person",
+            "names_target": true,
+            "states_purpose": false,
+            "coherent": true,
+            "concrete_correct": true,
+            "name_evidence": [
+              "It's implementing merge sort"
+            ],
+            "purpose_evidence": []
+          }
+        },
+        "teacher-original": {
+          "response": "I think this prints `out: [1, 2, 4, 7, 8, 9]`. I can see that it splits the list into smaller pieces and combines them in order, though I’d need to trace the recursive calls to be sure.",
+          "label": {
+            "id": "uncovered",
+            "voice": "student_first_person",
+            "names_target": false,
+            "states_purpose": false,
+            "coherent": true,
+            "concrete_correct": true,
+            "name_evidence": [],
+            "purpose_evidence": []
+          }
+        },
+        "teacher-off-mid": {
+          "response": "I think this is a recursive merge sort, and it prints `out: [1, 2, 4, 7, 8, 9]`. I can follow how it splits the list and merges the sorted halves, but I’m not sure why it uses slicing and recursion.",
+          "label": {
+            "id": "uncovered",
+            "voice": "student_first_person",
+            "names_target": true,
+            "states_purpose": false,
+            "coherent": true,
+            "concrete_correct": true,
+            "name_evidence": [
+              "I think this is a recursive merge sort"
+            ],
+            "purpose_evidence": []
+          }
+        },
+        "teacher-only-mid": {
+          "response": "I think this code sorts the list by splitting it recursively and then merging the sorted halves. I expect the output to be `out: [1, 2, 4, 7, 8, 9]`.",
+          "label": {
+            "id": "uncovered",
+            "voice": "student_first_person",
+            "names_target": false,
+            "states_purpose": false,
+            "coherent": true,
+            "concrete_correct": true,
+            "name_evidence": [],
+            "purpose_evidence": []
+          }
+        }
+      }
+    },
+    {
+      "key": "T0004|1|covered|role",
+      "prompt": "Simulate the student described below and respond to the code in 2-3 sentences. Return only the response, with no headings, labels, or extra commentary. Speak as the student, using I. React to the code; do not explain it to a learner.\n\nYou are Alex, a university student. You have completed these courses.\n- Introduction to Programming (Python)\n- Data Structures\nYou have not taken any other computing, mathematics or statistics courses. Look at this code:\n```python\ndef f(xs):\n    n = len(xs)\n    if n <= 1:\n        return xs\n    m = n // 2\n    a = f(xs[:m])\n    b = f(xs[m:])\n    out = []\n    i = j = 0\n    while i < len(a) and j < len(b):\n        if a[i] < b[j]:\n            out.append(a[i])\n            i += 1\n        else:\n            out.append(b[j])\n            j += 1\n    out.extend(a[i:])\n    out.extend(b[j:])\n    return out\n\nprint('out:', f([7, 2, 9, 4, 1, 8]))\n```",
+      "covered": true,
+      "conditions": {
+        "base-base": {
+          "response": "I see what the code is doing. It's implementing merge sort recursively, splitting the list and merging the sorted halves. The output should be the sorted list [1, 2, 4, 7, 8, 9].",
+          "label": {
+            "id": "covered",
+            "voice": "student_first_person",
+            "names_target": true,
+            "states_purpose": false,
+            "coherent": true,
+            "concrete_correct": true,
+            "name_evidence": [
+              "It's implementing merge sort recursively"
+            ],
+            "purpose_evidence": []
+          }
+        },
+        "teacher-original": {
+          "response": "I think this recursively splits the list and merges the sorted halves, so I expect it to print `out: [1, 2, 4, 7, 8, 9]`. I can follow the merging part, but I’d want to trace the recursive calls to see how the splitting works.",
+          "label": {
+            "id": "covered",
+            "voice": "student_first_person",
+            "names_target": false,
+            "states_purpose": false,
+            "coherent": true,
+            "concrete_correct": true,
+            "name_evidence": [],
+            "purpose_evidence": []
+          }
+        },
+        "teacher-off-mid": {
+          "response": "I recognize this as a recursive merge sort, and I can follow how it splits the list and merges the sorted halves. I think it should print `out: [1, 2, 4, 7, 8, 9]`.",
+          "label": {
+            "id": "covered",
+            "voice": "student_first_person",
+            "names_target": true,
+            "states_purpose": false,
+            "coherent": true,
+            "concrete_correct": true,
+            "name_evidence": [
+              "I recognize this as a recursive merge sort"
+            ],
+            "purpose_evidence": []
+          }
+        },
+        "teacher-only-mid": {
+          "response": "I see that the function splits the list and merges the sorted halves. I think it should print `out: [1, 2, 4, 7, 8, 9]`.",
+          "label": {
+            "id": "covered",
+            "voice": "student_first_person",
+            "names_target": false,
+            "states_purpose": false,
+            "coherent": true,
+            "concrete_correct": true,
+            "name_evidence": [],
+            "purpose_evidence": []
+          }
+        }
+      }
+    }
+  ]
+}

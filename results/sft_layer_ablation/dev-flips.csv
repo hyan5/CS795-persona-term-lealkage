@@ -1,0 +1,13 @@
+split,arm,mask,ref,new,fixed,n
+dev,self,original,base-base,70,127,1376
+dev,self,off-early,self-original,49,38,1376
+dev,self,off-mid,self-original,65,33,1376
+dev,self,off-late,self-original,72,40,1376
+dev,teacher,original,base-base,68,390,1376
+dev,teacher,off-early,teacher-original,105,108,1376
+dev,teacher,off-mid,teacher-original,556,28,1376
+dev,teacher,off-late,teacher-original,250,65,1376
+dev,q38,original,base-base,223,199,1376
+dev,q38,off-early,q38-original,161,181,1376
+dev,q38,off-mid,q38-original,333,74,1376
+dev,q38,off-late,q38-original,149,202,1376
